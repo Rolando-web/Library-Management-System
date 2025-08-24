@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  @apply w-full h-full bg-[url('./blob-scene-haikei.svg')] bg-no-repeat bg-center bg-cover;
+}
+
+.error {
+  @apply border-red-500;
+}
